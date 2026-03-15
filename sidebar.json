@@ -1,0 +1,35 @@
+[
+  {
+    "category": "Getting Started",
+    "items": [
+      { "title": "Technology Stack", "file": "technology_stack.md" },
+      { "title": "Architecture Diagrams", "file": "architecture_diagrams.md" }
+    ]
+  },
+  {
+    "category": "Integration Guides",
+    "items": [
+      { "title": "Zoom Integration Guide", "file": "zoom_guide.md" }
+    ]
+  },
+  {
+    "category": "Compliance Policies",
+    "items": [
+      { "title": "Security Policy", "file": "security_policy.md" },
+      { "title": "Privacy Policy", "file": "privacy_policy.md" },
+      { "title": "Infrastructure Policy", "file": "infrastructure_policy.md" },
+      { "title": "Data Retention Policy", "file": "data_retention_policy.md" },
+      { "title": "Incident Management", "file": "incident_management_policy.md" },
+      { "title": "Vulnerability Mgmt", "file": "vulnerability_management_policy.md" }
+    ]
+  },
+  {
+    "category": "Zoom Submission Evidences",
+    "items": [
+      { "title": "Zoom Submission Summary", "file": "zoom_submission_summary.md" },
+      { "title": "SSDLC Evidence", "file": "ssdlc_evidence.md" },
+      { "title": "SAST / DAST Evidence", "file": "sast_dast_evidence.md" },
+      { "title": "Security Roadmap", "file": "security_implementation_roadmap.md" }
+    ]
+  }
+]
